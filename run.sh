@@ -1,0 +1,1 @@
+python3 pcd2pgm_minimal.py --pcd /home/ly/SPACE_HDD/Projects/work_space_unitree/work_g1/g1_slam_nav_location/src/FAST_LIO_LOCALIZATION_HUMANOID/FAST_LIO/PCD/scans.pcd --res 0.05 --zmin -0.2 --zmax 0.8 --out map
